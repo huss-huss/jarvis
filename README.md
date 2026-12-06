@@ -1,5 +1,7 @@
 # JARVIS
 
+[![CI](https://github.com/huss-huss/jarvis/actions/workflows/ci.yml/badge.svg)](https://github.com/huss-huss/jarvis/actions/workflows/ci.yml)
+
 Local-first personal AI assistant for macOS (Apple Silicon).
 
 **Cost:** $0/month for core operation. Uses local [Ollama](https://ollama.com) — no OpenAI, Anthropic, or other paid APIs required.
